@@ -10,7 +10,7 @@ git init
 git add .
 git commit -m "Initial FarAbove.aero site"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/farabove-aero.git
+git remote add origin https://github.com/Yawn190/farabove-aero.git
 git push -u origin main
 ```
 
